@@ -1,0 +1,246 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    background-color: #ffffff;
+    color: #333333;
+}
+header{
+    background-color: #264653;
+    color: white;
+    padding: 20px;
+}
+.topo{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+.logo img{
+    height: 55px;
+}
+.titulo{
+    font-size: 28px;
+    font-weight: bold;
+    color: #e9c46a;
+}
+.slogan{
+    color: #e9c46a;
+}
+.descricao{
+    font-size: 14px;
+    opacity: 0.8;
+    margin-bottom: 15px;
+}
+.menu{
+    display: flex;
+    justify-content: center;
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 10px;
+}
+.menu a{
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    padding: 5px 10px;
+    transition: 0.3s;
+    border-radius: 1000px;
+}
+.menu a:hover{
+    background-color: #2a9d8f;
+    color: white;
+}
+.banner{
+    display: flex;
+    background-color: #f4f6f6;
+    padding: 60px 40px;
+    align-items: center;
+}
+.conteudo_banner{
+    flex: 1;
+    padding-right: 20px;
+}
+.conteudo_banner h1{
+    font-size: 36px;
+    color: #264653;
+    margin-bottom: 15px;
+}
+.quem_somos{
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.quem_somos h2{
+    text-align: center;
+    font-size: 32px;
+    color: #264653;
+    margin-bottom: 30px;
+}
+.historia{
+    line-height: 1.8;
+    text-align: justify;
+    margin-bottom: 30px;
+}
+.servicos{
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.servicos h2{
+    text-align: center;
+    font-size: 32px;
+    color: #264653;
+    margin-bottom: 30px;
+}
+.tipos_servicos{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.servico_especifico{
+    flex: 1;
+    min-width: 300px;
+    background-color: white;
+    border: 1px solid #e1e8e8;
+    padding: 25px;
+    box-shadow: 0 4px 12px black;
+}
+.servico_especifico h3{
+    color: #264653;
+    margin-bottom: 10px;
+}
+h2{
+    font-size: 32px;
+    color: #264653;
+    margin-bottom: 15px;
+    text-align: center;
+}
+.depoimentos{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+}
+.item_depoimento{
+    flex: 1;
+    background-color: #f4f6f6;
+    padding: 25px;
+    border-radius: 8px;
+    border-left: 5px solid #2a9d8f;
+    box-shadow: 0 4px 12px black;
+}
+.texto{
+    color: #555555;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+.cliente{
+    color: #264653;
+    font-size: 16px;
+    margin-bottom: 2px;
+}
+.cidade{
+    color: #2a9d8f;
+    font-size: 13px;
+    font-weight: bold;
+}
+.equipe{
+    display: flex;
+    gap: 25px;
+    margin-top: 20px;
+    justify-content: center;
+}
+
+.item_equipe{
+    background-color: #ffffff;
+    border: 1px solid #e1e8e8;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 12px black;
+}
+
+.item_equipe img{
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+    border: 3px solid #2a9d8f;
+}
+
+.item_equipe h3{
+    color: #264653;
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+.cargo{
+    color: #2a9d8f;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.bio{
+    color: #666666;
+    font-size: 14px;
+    line-height: 1.5;
+}
+footer{
+    background-color: #264653;
+    color: white;
+    padding: 40px 20px 20px 20px;
+    margin-top: 40px;
+}
+
+.rodape{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.item_rodape{
+    flex: 1;
+    min-width: 200px;
+}
+.item_rodape h3{
+    color: #e9c46a;
+    font-size: 18px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+.item_rodape p{
+    font-size: 14px;
+    color: #dddddd;
+    line-height: 1.6;
+    text-align: center;
+}
+a{
+    display: block;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    margin-bottom: 8px;
+    transition: 0.3s;
+    text-align: center;
+}
+a:hover{
+    color: #2a9d8f;
+}
+.direitos{
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    margin-top: 30px;
+    padding-top: 20px;
+}
+.direitos p{
+    font-size: 13px;
+    color: #aaaaaa;
+}

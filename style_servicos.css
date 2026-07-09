@@ -1,0 +1,192 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    background-color: #ffffff;
+    color: #333333;
+}
+header{
+    background-color: #264653;
+    color: white;
+    padding: 20px;
+}
+.topo{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+.logo img{
+    height: 55px;
+}
+.titulo{
+    font-size: 28px;
+    font-weight: bold;
+    color: #e9c46a;
+}
+.slogan{
+    color: #e9c46a;
+}
+.descricao{
+    font-size: 14px;
+    opacity: 0.8;
+    margin-bottom: 15px;
+}
+.menu{
+    display: flex;
+    justify-content: center;
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 10px;
+}
+.menu a{
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+    padding: 5px 10px;
+    transition: 0.3s;
+    border-radius: 1000px;
+}
+.menu a:hover{
+    background-color: #2a9d8f;
+    color: white;
+}
+.servicos{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 40px;
+}
+h1{
+    font-size: 36px;
+    color: #264653;
+    margin-bottom: 15px;
+    text-align: center;
+}
+.tipos_servicos{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin-bottom: 60px;
+}
+.item_servicos{
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 6px;
+    border-left: 5px solid #2a9d8f;
+    box-shadow: 0 4px 12px black;
+}
+.item_servicos h3{
+    font-size: 20px;
+    color: #264653;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+.item_servicos p{
+    font-size: 15px;
+    color: #555555;
+    line-height: 1.6;
+}
+h2{
+    font-size: 32px;
+    color: #264653;
+    margin-bottom: 15px;
+    text-align: center;
+}
+.observacao{
+    font-size: 16px;
+    color: #555555;
+    text-align: center;
+}
+.tabela{
+    margin-top: 40px;
+    overflow-x: auto;
+}
+.item_tabela{
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    box-shadow: 0 4px 12px black;
+    border-radius: 6px;
+    overflow: hidden;
+}
+.item_tabela th{
+    background-color: #264653;
+    color: white;
+    text-align: left;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+}
+.item_tabela td{
+    padding: 15px;
+    border-bottom: 1px solid #e0e0e0;
+    color: #444444;
+    font-size: 15px;
+    text-align: center;
+}
+.item_tabela tr{
+    background-color: #f8f9fa;
+}
+.item_tabela tr:hover{
+    box-shadow: 0 4px 12px black;
+}
+.item_tabela td{
+    font-weight: bold;
+    color: #555555;
+}
+footer{
+    background-color: #264653;
+    color: white;
+    padding: 40px 20px 20px 20px;
+    margin-top: 40px;
+}
+
+.rodape{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.item_rodape{
+    flex: 1;
+    min-width: 200px;
+}
+.item_rodape h3{
+    color: #e9c46a;
+    font-size: 18px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+.item_rodape p{
+    font-size: 14px;
+    color: #dddddd;
+    line-height: 1.6;
+    text-align: center;
+}
+a{
+    display: block;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    margin-bottom: 8px;
+    transition: 0.3s;
+    text-align: center;
+}
+a:hover{
+    color: #2a9d8f;
+}
+.direitos{
+    text-align: center;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    margin-top: 30px;
+    padding-top: 20px;
+}
+.direitos p{
+    font-size: 13px;
+    color: #aaaaaa;
+}
